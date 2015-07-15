@@ -3,3 +3,6 @@ Welcome to the QuizCoaster wiki!
 ○○テキストファイルに、  
 以下のフォーマットで記入する。  
 
+* kkkk  
+* ddd  
+
